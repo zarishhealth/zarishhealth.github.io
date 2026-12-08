@@ -28,5 +28,5 @@ The site describes the project as a prototype and does not claim that the softwa
 ## Related repositories
 
 - [Documentation](https://github.com/zarishhealth/docs)
-- [Builder workspace](https://github.com/zarishhealth/ZarishHealth-builder)
+- [Builder workspace](https://github.com/zarishhealth/builder)
 - [Organization profile and brand system](https://github.com/zarishhealth/.github)
