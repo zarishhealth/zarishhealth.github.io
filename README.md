@@ -5,7 +5,7 @@ This repository contains the public GitHub Pages homepage for [ZarishHealth](htt
 ## Files
 
 - `index.html` — accessible, responsive homepage
-- `styles.css` — site styling using the ZarishHealth brand system
+- `style.css` — site styling using the ZarishHealth brand system
 - `.nojekyll` — keeps GitHub Pages from processing files through Jekyll
 
 ## Brand assets
@@ -28,5 +28,5 @@ The site describes the project as a prototype and does not claim that the softwa
 ## Related repositories
 
 - [Documentation](https://github.com/zarishhealth/docs)
-- [Builder workspace](https://github.com/zarishhealth/ZarishHealth-builder)
+- [Builder workspace](https://github.com/zarishhealth/builder)
 - [Organization profile and brand system](https://github.com/zarishhealth/.github)
